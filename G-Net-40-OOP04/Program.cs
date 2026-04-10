@@ -1,5 +1,6 @@
 ﻿using System.Numerics;
 using System.Xml.Linq;
+using G_Net_40_OOP04.Classes;
 
 namespace G_Net_40_OOP04
 {
@@ -114,7 +115,50 @@ namespace G_Net_40_OOP04
             #endregion
 
 
+            #region Part 02
 
+            //// a.Create a Cinema and open it.
+
+            //Projector projector = new Projector();
+            //var cinema1 = new Cinema("Cinema 1", projector);
+            //cinema1.OpenCinema();
+
+            //// b. Create one StandardTicket, one VIPTicket, and one IMAXTicket.
+
+            //var ticket1Standard = new StandardTicket("Inception", 120, "A-5");
+            //var ticket2VIP = new VIPTicket("Avengers", 200, true);
+            //var ticket3IMAX = new IMAXTicket("Dune", 180, false);
+
+            //// c. Test both versions of SetPrice on one ticket.
+
+            //Console.WriteLine("========== SetPrice Test ==========");
+            //Console.WriteLine($"Setting price directly :  {ticket1Standard.SetPrice(150)}");
+            //Console.WriteLine($"Setting price With multiplier: 100 x 1.5 = {ticket1Standard.SetPrice(100,1.5m)}");
+
+            //Console.WriteLine();
+
+            //// d. Add all tickets to the Cinema and call PrintAllTickets().
+
+            //cinema1.AddTicket(ticket1Standard);
+            //cinema1.AddTicket(ticket2VIP);
+            //cinema1.AddTicket(ticket3IMAX);
+
+            //cinema1.PrintAllTickets();
+
+            //Console.WriteLine();
+
+            //// e. Call ProcessTicket() with one of the tickets.
+
+
+            //Console.WriteLine("========== Process Single Ticket ==========");
+
+            //TicketHelper.ProcessTicket(ticket2VIP);
+            //Console.WriteLine();
+
+            //// f. Close the Cinema.
+
+            //cinema1.CloseCinema();
+            #endregion
         }
     }
 }
